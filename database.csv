@@ -1,0 +1,21 @@
+Student_ID,Student_Name,Subject,Attempt_Time_Minutes,Score
+1001,Aarav Sharma,Mathematics,78,92
+1002,Diya Patel,Mathematics,90,85
+1003,Rohan Gupta,Mathematics,120,67
+1004,Ananya Singh,Mathematics,95,74
+1005,Vivaan Mehta,Mathematics,130,56
+1006,Ishita Verma,Mathematics,70,98
+1007,Aditya Nair,Science,84,81
+1008,Meera Joshi,Science,102,69
+1009,Arjun Kapoor,Science,88,77
+1010,Kavya Reddy,English,82,88
+1011,Rahul Das,English,96,79
+1012,Sneha Iyer,English,75,91
+1013,Yash Malhotra,Physics,110,63
+1014,Priya Chawla,Physics,105,72
+1015,Karan Bhat,Chemistry,98,83
+1016,Nisha Roy,Chemistry,80,95
+1017,Ayaan Khan,Biology,93,76
+1018,Riya Sen,Biology,87,89
+1019,Dev Agarwal,Computer Science,65,97
+1020,Tanvi Jain,Computer Science,115,61
